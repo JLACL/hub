@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-16",
+  "repo": "https://github.com/JLACL/hub",
+  "tools": [
+    {"dir": "signdock", "upstream": "xiangsir4088/signdock", "type": "windows-tray", "platforms": ["WorkBuddy", "Trae", "Qoder", "秒哒"]},
+    {"dir": "anyrouter-auto-checkin", "upstream": "panxunying/anyrouter-auto-checkin", "type": "browser-extension", "platforms": ["AnyRouter", "OmniAI", "星驰API", "ChatflowsAI", "AgentRouter", "轻享AI", "KEY RUO", "AI福利站", "贾维斯"]},
+    {"dir": "ai-token-checkin-workers", "upstream": "DewellNaa/ai-token-checkin-workers", "type": "cloudflare-workers", "platforms": ["WorkBuddy", "Trae CN", "Qoder CN", "MiniMax Code", "ZCode"]},
+    {"dir": "ai-codepass", "upstream": "maobukeai/ai-codepass", "type": "desktop-app", "platforms": ["CodeBuddy", "Qoder", "Trae"]},
+    {"dir": "qoder-cf-checkin", "upstream": "chevy222/qoder-cf-checkin", "type": "cloudflare-worker", "platforms": ["Qoder"]},
+    {"dir": "trae-cf-checkin", "upstream": "chevy222/trae-cf-checkin", "type": "cloudflare-worker", "platforms": ["Trae Work"]}
+  ]
+}
